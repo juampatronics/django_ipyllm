@@ -6,11 +6,28 @@ readme = "README.md"
 authors = [
   { name = "Juan Pablo de la Cruz Gutiérrez", email = "juampatronics@gmail.com" },
 ]
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+keywords = ["django", "ipyllm", "ipython", "debugging", "llm"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Software Development :: Debuggers",
+  "Framework :: IPython",
+  "Framework :: Django",
+]
 requires-python = ">=3.11"
 dependencies = ["django>=5.2", "ipyllm>=0.8.2"]
 
-[project.scripts]
-django-ipyllm = "django_ipyllm:main"
+[project.urls]
+Repository = "https://github.com/juampatronics/django_ipyllm"
+Homepage = "https://github.com/juampatronics/django_ipyllm"
 
 [dependency-groups]
 dev = ["pytest>=8.4"]

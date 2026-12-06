@@ -1,7 +1,8 @@
 # django-ipyllm
 
-Django debugging with [IPython](https://ipython.readthedocs.io/) and
-[ipyllm](https://github.com/juampatronics/ipyllm):
+Companion to [ipyllm](https://github.com/juampatronics/ipyllm) — LLM-assisted
+debugging for Django, for developers who already use ipyllm. Built on
+[IPython](https://ipython.readthedocs.io/):
 
 - **Middleware**: when a view raises and `DEBUG=True`, drop into a blocking
   IPython session in your terminal with `request`, `exception` and the full
