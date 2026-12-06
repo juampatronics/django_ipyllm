@@ -1,0 +1,20 @@
+[project]
+name = "django-ipyllm"
+version = "0.1.1"
+description = "IPython/ipyllm debugging for Django: exception-triggered IPython sessions and a shell command with ipyllm preloaded."
+readme = "README.md"
+authors = [
+  { name = "Juan Pablo de la Cruz Gutiérrez", email = "juampatronics@gmail.com" },
+]
+requires-python = ">=3.11"
+dependencies = ["django>=5.2", "ipyllm>=0.8.2"]
+
+[project.scripts]
+django-ipyllm = "django_ipyllm:main"
+
+[dependency-groups]
+dev = ["pytest>=8.4"]
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
