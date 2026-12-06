@@ -1,5 +1,14 @@
 # django-ipyllm
 
+<a href="https://github.com/juampatronics/django_ipyllm/actions/workflows/ci.yml">
+  <img src="https://img.shields.io/github/actions/workflow/status/juampatronics/django_ipyllm/ci.yml?branch=master&label=CI&logo=github" alt="CI Status"></a>
+<a href="https://github.com/juampatronics/django_ipyllm/blob/master/LICENSE">
+  <img src="https://img.shields.io/github/license/juampatronics/django_ipyllm?logo=github" alt="License: Apache-2.0"></a>
+<a href="https://github.com/juampatronics/django_ipyllm">
+  <img src="https://img.shields.io/badge/python-%3E%3D%203.11-blue" alt="Python >= 3.11"></a>
+<a href="https://github.com/juampatronics/django_ipyllm">
+  <img src="https://img.shields.io/badge/django-%3E%3D%205.2-blue" alt="Django >= 5.2"></a>
+
 Companion to [ipyllm](https://github.com/juampatronics/ipyllm) — LLM-assisted
 debugging for Django, for developers who already use ipyllm. Built on
 [IPython](https://ipython.readthedocs.io/):
